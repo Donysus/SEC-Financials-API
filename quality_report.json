@@ -1,0 +1,31 @@
+{
+ "companies": 503,
+ "raw_fact_rows": 353063,
+ "normalized_values": 91370,
+ "restated_periods_resolved": 11804,
+ "revenue_concepts_used_2015_2024": {
+  "RevenueFromContractWithCustomerExcludingAssessedTax": 2596,
+  "Revenues": 1668,
+  "RevenueFromContractWithCustomerIncludingAssessedTax": 199,
+  "SalesRevenueNet": 177,
+  "RevenuesNetOfInterestExpense": 34,
+  "SalesRevenueGoodsNet": 32,
+  "InterestAndDividendIncomeOperating": 24,
+  "RegulatedAndUnregulatedOperatingRevenue": 21,
+  "SalesRevenueServicesNet": 10,
+  "RealEstateRevenueNet": 5,
+  "ElectricUtilityRevenue": 1
+ },
+ "core_item_coverage_2015_2024": 0.9697032151690025,
+ "company_years_2015_2024": 4852,
+ "balance_identity_pass_rate": 0.9708614864864865,
+ "balance_identity_checked": 4736,
+ "derived_liabilities": 2458,
+ "quality_flags": {
+  "assets_ne_liabilities_and_equity": 89,
+  "balance_identity_break": 308,
+  "negative_revenue": 2,
+  "non_positive_assets": 2,
+  "yoy_jump_over_10x": 18
+ }
+}
